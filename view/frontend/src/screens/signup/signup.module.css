@@ -1,0 +1,112 @@
+.mainDiv {
+  width: 100%;
+  min-height: 100vh;
+  height: auto;
+  background-color: #f0f0f0;
+  padding: 20px;
+}
+
+/* logo */
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 345px;
+  cursor: pointer;
+}
+.bagIcon {
+  color: #e500e4;
+  font-size: 42px;
+  margin-right: 5px;
+  font-weight: 600;
+}
+.logo > h1 {
+  color: #151d79;
+  font-size: 25px;
+  margin-top: 5px;
+  font-weight: 600;
+}
+
+.container {
+  min-height: 87vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.subContainer {
+  text-align: center;
+  padding: 20px;
+  width: 340px;
+}
+.subContainer > h1 {
+  font-size: 30px;
+  color: black;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+.credentialField {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid rgb(182, 182, 182);
+  background-color: #f8f8f8;
+  font-size: 17px;
+}
+
+.credentialField:focus {
+  border: 1px solid #151d79;
+  outline: none;
+}
+.subContainer > form > div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  color: black;
+  position: relative;
+}
+.subContainer > form > div > span {
+  cursor: pointer;
+  position: absolute;
+  right: 3.5%;
+}
+.btn {
+  margin: 20px 0;
+  padding: 7px 14px;
+  border: none;
+  color: white;
+  background-color: #151d79;
+  font-size: 17px;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 2px solid #151d79;
+  width: 100%;
+}
+.btn:hover {
+  transition: all 0.3s;
+  background-color: white;
+  color: #151d79;
+}
+.linkDiv {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 500;
+}
+.link {
+  font-size: 14px;
+  text-decoration: none;
+  margin-left: 5px;
+  color: #151d79;
+  font-weight: 500;
+  letter-spacing: -0.5px;
+  cursor: pointer;
+}
+.link:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,40 @@
+2.2.4 Frontend
+1. Users can create an account, update and delete an account
+2. Users have a profile page.
+3. Users can create, update and delete a project for their system.
+
+4. Users can specify multiple photovoltaic system products within of a project.
+5. User can choose between 3 different pre-defined photovoltaic system products.
+These predefined values should be realistic, look for the values of the companies, i.e. Hanwha Q-
+Cells, First Solar, Aiko, JinkoSolar, etc.
+6. Users have an overview page over all their projects and the related photovoltaic system
+products.
+7. Users can see a visual map (leaflet, openstreetmap, etc), where all the locations of their
+photovoltaic system products is located.
+8. Users can generate a report for each photovoltaic system product, showing the electricity
+produced over the last 30 days is generated, based on 6 parameters.
+9. The 6 parameters are: Power peak, orientation(N/E/S/W), inclination/tilt, area (m²), longitude,
+latitude.
+10. These 6 parameters must be pre-set each time a new project/product is created.
+11. Be aware, that the peak power is not a constant variable, it changes every hour and every
+day! This is your part to face this challenge and give a good calculation process!
+
+
+
+here the API that we are going to use to calculate the power peak , please take a look to use it when you define the data modules
+https://openweathermap.org/api/solar-energy-prediction#api
+here is the main API that we use it to retrieve the data that we provide in our product inside each project
+https://openweathermap.org/api/one-call-3
+use it to define the data modules for the product
+so the data module will be like :
+1- user : id , first_name , last_name , email, password , country , address , array include user project[].
+2- project: id , title , description , array include the products inside the one project .
+3-product : id , title , Power peak(from the special API ), orientation(N/E/S/W), inclination/tilt, area (m²) , longitude,latitude.
+also we have to apply a auth layers like JWT, and do cronjob to send email and update the data every night
+
+old token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY0OGM4ODY4OTAwZWJmYTM4Mjk4Y2Q3OSIsImlhdCI6MTY4Nzc5NzI1NCwiZXhwIjoxNjg3ODgzNjU0fQ.lOA5k0EWjQAfFLifCpRuMSQ5jX7vD4KSt7DNgySEqVU
+
+1. disable edit and delete done
+2. x, y days and electricity per day
+3. registered email to report or another email done
+4. redirect to product page done

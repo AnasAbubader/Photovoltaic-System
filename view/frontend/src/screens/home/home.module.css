@@ -1,0 +1,160 @@
+/* background image */
+
+.mainDiv {
+  width: 100%;
+  height: auto;
+  position: relative;
+}
+.container {
+  background-image: url(../../images/bg-img.jpg);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+}
+.container > div {
+  background-color: rgba(0, 0, 0, 0.1);
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding-left: 100px;
+}
+.subContainer {
+  padding: 20px;
+  margin-top: 100px;
+  background-color: #ec437c;
+  border-radius: 20px;
+  width: 600px;
+}
+.subContainer > h2 {
+  color: white;
+  font-size: 27px;
+  font-weight: 500;
+  line-height: 35px;
+}
+.subContainer > p {
+  margin-top: 10px;
+  color: white;
+  font-size: 19px;
+}
+.subContainer > a {
+  display: block;
+  padding: 10px 20px;
+  width: 130px;
+  border: 2px solid white;
+  cursor: pointer;
+  margin-top: 20px;
+  border-radius: 3px;
+  background-color: white;
+  color: #ec437c;
+  font-size: 16.5px;
+  font-weight: 500;
+  text-decoration: none;
+}
+.subContainer > a:hover {
+  transition: all 0.3s;
+  background-color: transparent;
+  color: white;
+}
+
+/* latest products */
+
+.latestProducts {
+  height: auto;
+  width: 100%;
+  padding: 70px 50px;
+  background-color: #f0f0f0;
+}
+.latestProducts > h1 {
+  font-size: 27px;
+  font-weight: 500;
+}
+.underline {
+  background-color: #ec437c;
+  width: 50px;
+  height: 5px;
+  border-radius: 20px;
+}
+.cardWrapper {
+  margin-top: 35px;
+  display: flex;
+  flex-wrap: wrap;
+}
+.heading {
+  font-size: 20px;
+  font-weight: 600;
+  color: #151d79;
+}
+.subHeading {
+  font-size: 18px;
+  font-weight: 600;
+}
+.project {
+  margin-top: 15px;
+  border: 2px solid #151d79;
+  width: 100%;
+  padding: 15px;
+  border-radius: 7px;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+}
+.project > p {
+  width: 94.5%;
+  margin-right: 12px;
+  font-size: 17px;
+}
+.card {
+  cursor: pointer;
+  box-shadow: 0 0 2px 2px rgb(146, 146, 146);
+  background-color: white;
+  border-radius: 4px;
+  margin-right: 40px;
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+.card:hover {
+  transform: scale(1.07);
+  transition: all 0.4s;
+}
+.card > img {
+  border-radius: 4px 4px 0 0;
+  width: 220px;
+  height: 220px;
+}
+.card > div {
+  border-radius: 0 0 4px 4px;
+  padding: 10px 15px;
+  background-color: #f0f0f0;
+}
+.card > div > p {
+  margin-top: 10px;
+}
+.card > div > h3:nth-child(2) {
+  margin: 10px 0;
+  font-weight: 500;
+  font-size: 20px;
+}
+.card > div > h3:nth-child(3) {
+  text-align: right;
+  font-weight: 500;
+  color: #ec437c;
+}
+
+/* media query */
+
+@media only screen and (max-width: 800px) {
+  .container > div {
+    padding-left: 0px;
+  }
+  .subContainer {
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 100px;
+  }
+}
